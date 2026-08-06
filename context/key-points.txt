@@ -1,0 +1,36 @@
+KEY POINTS - August 2026 reporting period
+
+This is the part the skill never touches. Whatever goes here is what
+actually shows up in the report's call-out section, in your own words.
+
+SUMMARY
+
+Adoption crossed a real threshold this month. Not just seat activation,
+weekly active use is up across three business units, which is the
+harder number to move.
+
+CALL-OUTS
+
+- The Flight Academy 301 tier graduated its first cohort. Two of them
+  have already packaged reusable patterns other teams picked up
+  within the same week, faster than any prior cohort.
+
+- One recurring theme from office hours: cost visibility on premium
+  requests keeps coming up. Not a blocker yet, but worth a real answer
+  before next quarter, before it becomes one.
+
+- Two teams are independently building near-identical Jira triage
+  automations. Neither knows about the other. Worth connecting them
+  before they finish duplicating the work.
+
+NEEDS ATTENTION
+
+Nothing genuinely blocked this period. The cost visibility question
+above is the closest thing to a risk, and it's still early enough to
+get ahead of.
+
+WHAT I NEED
+
+Fifteen minutes with whoever owns the premium request billing model,
+so the cost visibility question has a real answer instead of a shrug
+in the next office hours.

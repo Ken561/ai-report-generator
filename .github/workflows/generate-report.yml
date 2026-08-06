@@ -1,0 +1,42 @@
+name: Generate status report
+
+# Illustrative. Running this for real requires secrets for whatever agent
+# or CLI actually executes the skill, and a configured Jira MCP connection.
+# This is here to show the shape of running the skill on a schedule
+# instead of by hand, not a ready-to-run pipeline.
+
+on:
+  schedule:
+    # Runs the first day of every month at 13:00 UTC. Adjust to your
+    # actual reporting cadence.
+    - cron: "0 13 1 * *"
+  workflow_dispatch: {}
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Confirm key points are current
+        run: |
+          if [ ! -s context/key-points.txt ]; then
+            echo "context/key-points.txt is empty. A report without human-written call-outs is worse than no report."
+            exit 1
+          fi
+
+      # This step is a placeholder. Running SKILL.md's instructions for
+      # real requires whatever agent runtime you're using, and that
+      # runtime needs its own Jira MCP connection configured with secrets
+      # stored in this repo's settings, not committed here.
+      - name: Run the report generation skill
+        run: |
+          echo "Wire this step to your actual agent runtime."
+          echo "It should read SKILL.md and produce reports/status-report-$(date +%F).html"
+
+      - name: Upload generated report
+        uses: actions/upload-artifact@v4
+        with:
+          name: status-report
+          path: reports/*.html
