@@ -1,0 +1,37 @@
+KEY POINTS - August 2026
+
+Everything in this file is mine. The skill does not touch it, it only
+formats it. If this file is empty, generate refuses to run.
+
+WHAT CHANGED
+
+Agent-surface usage is now the largest single category among active
+users, which it wasn't last period. That's the shift worth naming.
+Completions-only users are the group that stalls out.
+
+CALL-OUTS
+
+- The three users sitting at zero active weeks are all in teams where
+  the seat was assigned but nobody ran an onboarding session. That's
+  an onboarding gap, not an interest gap. Worth a first-run session
+  rather than another announcement.
+
+- Two of the completions-only users have dropped to near-zero recent
+  activity. Same pattern I saw last quarter, people who never got
+  past autocomplete tend not to stick. This is the argument for the
+  201 tier existing.
+
+- Identity came onboard most recently and already has two users on
+  the agent surface within a month. Worth asking that team what they
+  did differently, it's faster than any other cohort so far.
+
+NEEDS ATTENTION
+
+Nothing blocked. The onboarding gap above is the thing most likely to
+become a problem if it's still there next period.
+
+WHAT I NEED
+
+Confirmation on whether the three unactivated seats should be
+reassigned or held. I'd rather hold and run the session, but that's
+a budget call, not mine.
