@@ -35,6 +35,14 @@ jobs:
           echo "Wire this step to your actual agent runtime."
           echo "It should read SKILL.md and produce reports/status-report-$(date +%F).html"
 
+      - name: Validate generated report
+        run: |
+          report_file="reports/status-report-$(date +%F).html"
+          if grep -q '—' "$report_file"; then
+            echo "Error: Generated report contains em dashes (—). SKILL.md requires no em dashes in generated content."
+            exit 1
+          fi
+
       - name: Upload generated report
         uses: actions/upload-artifact@v4
         with:
